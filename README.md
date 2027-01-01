@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0001-two-sum) |
 | [0485-max-consecutive-ones](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1480-running-sum-of-1d-array](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0001-two-sum) |
+| [0645-set-mismatch](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Linked List
 |  |
@@ -45,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/KodatiHarshitha/leetcode-solutions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
